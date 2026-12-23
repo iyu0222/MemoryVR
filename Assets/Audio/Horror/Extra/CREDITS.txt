@@ -1,0 +1,8 @@
+Extra horror sounds (all CC0 / public domain, from OpenGameArt.org):
+- stings/: "Horror Hit Soundpack 1" https://opengameart.org/content/horror-hit-soundpack-1
+- knocks/: "100 CC0 metal and wood SFX" https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+           "Creaky Door Hinge Spooky" https://opengameart.org/content/creaky-door-hinge-spooky
+- moans/:  "Ghost Monster Voice Moaning & Growling" (qubodup) https://opengameart.org/content/ghost-monster-voice-moaning-growling
+- whispers/: cut and reversed from "Voices of Madness" (eugeneloza) https://opengameart.org/content/voices-of-madness
+- knocks/knock_seq_*.wav: knocking patterns put together from the wood hits above (with a little echo).
+- stings/: volume evened out and trimmed to 4.5 s.
